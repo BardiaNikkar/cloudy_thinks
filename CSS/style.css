@@ -1,0 +1,158 @@
+/* Color Palette */
+
+:root {
+	--paper: #F3EBDD;
+	--paper-dark: #E7DDCA;
+	--green: #344B3D;
+	--green-light: #71816A;
+	--text: #41443D;
+}
+
+
+/* General Style */
+
+* {
+	box-sizing: border-box;	
+	margin: 0;
+	padding: 0;	
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	font-family: "Vazirmatn", sans-serif;
+	direction: rtl;
+	background-color: var(--paper);
+	color: var(--text);
+	line-height: 2;
+}
+
+a {
+	color: var(--green);
+}
+
+/* Header */
+
+header {
+	padding: 20px 8%;
+	border-bottom: 1px solid var(--paper-dark);
+}
+
+nav {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.logo {
+	text-decoration: none;
+	color: var(--green);
+	font-size: 25px;
+	font-weight: bold;
+}
+
+nav ul {
+	display: flex;
+	list-style: none;
+	gap: 35px;
+}
+
+
+nav ul a {
+	text-decoration: none;
+	color: var(--green-light);
+	font-size: 15px;
+	transition: color 0.3s ease;
+}
+
+nav ul a:hover {
+	color: var(--green);
+}
+
+/* Main Layout */
+
+main {
+	width: " 84%";
+	max-width: 1000px;
+	margin: 0 auto;
+}
+
+/* Hero Section */
+
+#home {
+	text-align: center;
+	oadding: 90px 0;
+}
+
+.hero-cloud {
+    width: 100px;
+    height: auto;
+    color: var(--green);
+    display: block;
+    margin: 0 auto 25px;
+}
+
+#home h1 {
+	color: var(--green);
+	font-size: 38px;
+	margin-bottom: 20px;
+}
+
+/* Articles Section */
+
+#articles {
+	padding: 40px 0;
+	border-top: 1px solid var(--paper-dark);
+}
+
+#articles h2,
+#about h2 {
+	color: var(--green);
+	font-size: 25px;
+	margin-bottom: 30px;
+}
+
+#articles article {
+    padding: 25px 0;
+    border-bottom: 1px solid var(--paper-dark);
+}
+
+#articles article h3 {
+    color: var(--green);
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+#articles article p {
+    color: var(--text);
+    font-size: 15px;
+}
+
+#articles article a {
+    display: inline-block;
+    margin-top: 12px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* About Section */
+
+#about {
+	padding: 40px 0;
+	border-bottom: 1px solid var(--paper-dark);
+}
+
+#about p {
+	color: var(--text);
+}
+
+/* Footer */
+
+footer {
+	color: var(--green-light);
+	text-align: center;
+	font-size: 13px;
+	padding: 25px 8%;
+}
