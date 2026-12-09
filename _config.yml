@@ -1,0 +1,7 @@
+title: "فکرهای ابری"
+description: "ابرهایی از آسمان ذهنم"
+
+lang: fa
+markdown: kramdown
+
+permalink: /articles/:title/
