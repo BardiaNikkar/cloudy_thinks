@@ -1,31 +1,35 @@
+---
 layout: default
+---
 
-<article class="article-pages">
-	
-	<header class="post-header">
+<article class="article-page">
 
-		<p class="post-category">
-			{{ page.category }}
-		</p>
+    <header class="post-header">
 
-		<h1>
-			{{ page.title }}
-		</h1>
+        <p class="post-category">
+            {{ page.category }}
+        </p>
 
-		<div class="post-meta">
-			<time datetime="{{ page.date | date_to_xmlschema }}">
-				{{ page.date | date: "%Y%m%d" }}
-		     	</time>
-		</div>
-	</header>
+        <h1>
+            {{ page.title }}
+        </h1>
 
-	<div class="post-content">
-		{{ content }}
-	</div>
+        <div class="post-meta">
+            <time datetime="{{ page.date | date_to_xmlschema }}">
+                {{ page.date | date: "%Y/%m/%d" }}
+            </time>
+        </div>
 
-	<footer class="post-footer">
-		<a href="{{ '/' | relative_url }}#articles">
-			بازگشت به نوشته ها
-		</a>
-	</footer>
+    </header>
+
+    <div class="post-content">
+        {{ content }}
+    </div>
+
+    <footer class="post-footer">
+        <a href="{{ '/' | relative_url }}#articles">
+            بازگشت به نوشته‌ها
+        </a>
+    </footer>
+
 </article>

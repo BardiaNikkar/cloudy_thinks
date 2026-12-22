@@ -2,7 +2,7 @@
 <html lang="fa" dir="rtl">
 	
 <head>
-	<meta charset="UTF_8">
+	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 	<title>Cloudy Thinks</title>
@@ -34,51 +34,90 @@
 	<!-- Main -->
 	<main>
 
-		<!-- Hero Section -->
-		<section id="home">
-			 <svg
-       		 class="hero-cloud"
-      		 viewBox="0 0 120 80"
-       		 xmlns="http://www.w3.org/2000/svg"
-       		 aria-label="ابر"
-       		 role="img"
-   			 >
-       		 <path
-           	 d="M31 61
-              	 H88
-              	 C101 61 110 52 110 41
-              	 C110 30 102 22 91 21
-              	 C87 8 76 2 63 2
-              	 C48 2 37 12 34 25
-              	 C22 24 11 32 11 43
-            	 C11 53 19 61 31 61 Z"
-           	 fill="none"
-           	 stroke="currentColor"
-           	 stroke-width="2.5"
-            	 stroke-linecap="round"
-           	 stroke-linejoin="round"
-        	/>
-  	 	 </svg>
+		---
+layout: default
+title: خانه
+---
 
+<!-- Hero Section -->
+<section id="home">
 
-			<h1>ابرهایی از آسمان ذهن</h1>
-		</section>
+    <svg
+        class="hero-cloud"
+        viewBox="0 0 120 80"
+        xmlns="http://www.w3.org/2000/svg"
+        aria-label="ابر"
+        role="img"
+    >
+        <path
+            d="M31 61
+               H88
+               C101 61 110 52 110 41
+               C110 30 102 22 91 21
+               C87 8 76 2 63 2
+               C48 2 37 12 34 25
+               C22 24 11 32 11 43
+               C11 53 19 61 31 61 Z"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+        />
+    </svg>
 
-		<!-- Articles Section -->
-		<section id="articles">
+    <h1>ابرهایی از آسمان ذهن</h1>
 
-			<h2>آخرین نوشته ها</h2>
+</section>
 
-		</section>
+<!-- Articles Section -->
+<section id="articles" class="articles-section">
 
-		<!-- About Section -->
-		<section>
-			<h2>درباره فکرهای ابری</h2>
+    <h2>نوشته‌ها</h2>
 
-			<p>
-			من بردیا هستم و اینجا گوشه کوچکی از اینترنت برای ثبت فکرها و نوشته های من هست
-			</p>
-		</section>
+    {% for post in site.posts %}
+
+        <article class="article-card">
+
+            <p class="post-category">
+                {{ post.category }}
+            </p>
+
+            <h3>
+                <a href="{{ post.url | relative_url }}">
+                    {{ post.title }}
+                </a>
+            </h3>
+
+            <time datetime="{{ post.date | date_to_xmlschema }}">
+                {{ post.date | date: "%Y/%m/%d" }}
+            </time>
+
+            <p>
+                {{ post.excerpt | strip_html | truncate: 180 }}
+            </p>
+
+            <a href="{{ post.url | relative_url }}">
+                ادامه مطلب
+            </a>
+
+        </article>
+
+    {% endfor %}
+
+</section>
+
+<!-- About Section -->
+<section id="about" class="darrr">
+
+    <h2>درباره فکرهای ابری</h2>
+
+    <p>
+        من بردیا هستم و اینجا گوشه کوچکی از اینترنت
+        برای ثبت فکرها و نوشته‌های من هست.
+    </p>
+
+</section>
 	</main>
 	
 	<!-- Footer -->

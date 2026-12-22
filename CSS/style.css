@@ -8,6 +8,10 @@
 	--text: #41443D;
 }
 
+::selection{
+	color: var(--paper);
+	background-color: var(--green);
+}
 
 /* General Style */
 
@@ -75,15 +79,15 @@ nav ul a:hover {
 
 main {
 	width: " 84%";
-	max-width: 1000px;
-	margin: 0 auto;
+	/*max-width: 1000px; */
+	margin: 10px;
 }
 
 /* Hero Section */
 
 #home {
 	text-align: center;
-	oadding: 90px 0;
+	padding: 40px 0;
 }
 
 .hero-cloud {
@@ -91,7 +95,7 @@ main {
     height: auto;
     color: var(--green);
     display: block;
-    margin: 0 auto 25px;
+    margin: 0 auto 10px;
 }
 
 #home h1 {
@@ -112,7 +116,12 @@ main {
 	color: var(--green);
 	font-size: 25px;
 	margin-bottom: 30px;
+	margin-right: 115px;
 }
+
+/*.darrr {
+	margin-right: 115px;
+}*/
 
 #articles article {
     padding: 25px 0;
