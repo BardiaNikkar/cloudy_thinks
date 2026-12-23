@@ -4,4 +4,7 @@ description: "ابرهایی از آسمان ذهنم"
 lang: fa
 markdown: kramdown
 
+url: "https://BardiaNikkar.github.io"
+baseurl: "/cloudy_thinks"
+
 permalink: /articles/:title/
